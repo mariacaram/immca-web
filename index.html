@@ -813,6 +813,10 @@ html.mm-lock,html.mm-lock body{overflow:hidden}
 .startup-facts span{color:var(--muted);font-size:16px;line-height:1.45}
 .startup .social{display:inline-flex}
 .startup-link{margin-top:4px}
+.startup-col{display:grid;gap:clamp(16px,1.8vw,24px);align-content:center}
+.startup-marca{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.startup-marca img{width:100%;height:auto;display:block}
+.startup-txt>p:not(.lead)+p{margin-top:15px}
 .startup-foto{margin:0}
 .startup-foto img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);display:block;background:var(--bg-2);transition:transform .7s var(--ease)}
 .startup-foto:hover img{transform:translateY(-4px)}
@@ -3260,7 +3264,8 @@ button.tl-img:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
       <div class="startup-txt">
         <span class="mono kicker">Startups nacidas en el IMMCA</span>
         <h2>BrinDx</h2>
-        <p class="lead">Una empresa de base tecnológica nacida en el instituto, para detectar las enfermedades neurodegenerativas antes de que aparezcan los síntomas.</p>
+        <p class="lead">Una empresa de base tecnológica fundada por investigadores del instituto, para detectar las enfermedades neurodegenerativas antes de que aparezcan los síntomas.</p>
+        <p>Una empresa de base tecnológica se funda sobre conocimiento propio: su activo principal no es un capital ni una cartera de clientes, sino resultados de investigación y las patentes que los protegen. La creamos para darle valor de mercado a lo que investigamos. Una patente, sola, no llega a ningún paciente: hace falta una estructura capaz de sacar un desarrollo del laboratorio, conseguir inversión y recorrer el camino —largo y caro— que separa una prueba de concepto de un producto aprobado. Es la vía por la que los institutos de medicina traslacional de todo el mundo llevan sus hallazgos a la clínica.</p>
         <p>Cuando aparece el primer síntoma, la enfermedad lleva años avanzando en silencio. BrinDx trabaja sobre esa ventana previa, con dos desarrollos en paralelo: <b>radiotrazadores</b> para ver por imágenes los agregados de proteína en etapas tempranas, y la detección de marcadores en <b>vesículas extracelulares aisladas de sangre</b>, una vía menos invasiva que la punción lumbar.</p>
         <p>Su equipo reúne a estudiantes y graduados de la UNT con investigadores del CONICET y del SIPROSA. Ofrece además proteínas recombinantes y kits de ensayo para investigación, y junto con el instituto busca adaptar la técnica RT-QuIC con insumos locales para que funcione en sangre.</p>
         <ul class="startup-facts">
@@ -3270,10 +3275,13 @@ button.tl-img:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
         </ul>
         <a class="btn btn-ghost startup-link" href="https://brindx.com" target="_blank" rel="noopener">Más información en brindx.com <i class="ph ph-arrow-up-right"></i></a>
       </div>
-      <figure class="startup-foto">
+      <div class="startup-col">
+        <figure class="startup-marca"><img src="img/brindx-marca.webp" alt="Isologotipo de BrinDx" loading="lazy" width="1400" height="776"></figure>
+        <figure class="startup-foto">
         <img src="img/brindx-laboratorio.webp" alt="Dos integrantes del equipo trabajando en el microscopio del instituto" loading="lazy">
         <figcaption class="mono">En el laboratorio del instituto, donde nació la empresa</figcaption>
-      </figure>
+        </figure>
+      </div>
     </div>
   </div>
 </section>
